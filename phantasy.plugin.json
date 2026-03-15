@@ -1,0 +1,21 @@
+{
+  "name": "@phantasy/plugin-x402-gateway",
+  "version": "2.0.0",
+  "description": "x402 payment-gateway plugin for Phantasy businesses.",
+  "displayName": "X402 Gateway",
+  "workspace": "business",
+  "extensionKind": "integration",
+  "adminSurface": {
+    "tabId": "x402-gateway",
+    "label": "X402 Gateway",
+    "section": "business",
+    "workspace": "business",
+    "kind": "generic",
+    "keywords": [
+      "x402",
+      "payments",
+      "gateway",
+      "commerce"
+    ]
+  }
+}
